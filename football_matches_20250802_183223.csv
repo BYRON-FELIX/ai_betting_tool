@@ -1,0 +1,51 @@
+match_id,date,status,home_team,away_team,venue,league_id
+1378969,2025-08-15T19:00:00+00:00,Not Started,Liverpool,Bournemouth,Anfield,39
+1378970,2025-08-16T11:30:00+00:00,Not Started,Aston Villa,Newcastle,Villa Park,39
+1378974,2025-08-16T14:00:00+00:00,Not Started,Tottenham,Burnley,Tottenham Hotspur Stadium,39
+1378971,2025-08-16T14:00:00+00:00,Not Started,Brighton,Fulham,American Express Stadium,39
+1378973,2025-08-16T14:00:00+00:00,Not Started,Sunderland,West Ham,Stadium of Light,39
+1378975,2025-08-16T16:30:00+00:00,Not Started,Wolves,Manchester City,Molineux Stadium,39
+1378976,2025-08-17T13:00:00+00:00,Not Started,Chelsea,Crystal Palace,Stamford Bridge,39
+1378972,2025-08-17T13:00:00+00:00,Not Started,Nottingham Forest,Brentford,The City Ground,39
+1378977,2025-08-17T15:30:00+00:00,Not Started,Manchester United,Arsenal,Old Trafford,39
+1378978,2025-08-18T19:00:00+00:00,Not Started,Leeds,Everton,Elland Road,39
+1378988,2025-08-22T19:00:00+00:00,Not Started,West Ham,Chelsea,London Stadium,39
+1378986,2025-08-23T11:30:00+00:00,Not Started,Manchester City,Tottenham,Etihad Stadium,39
+1378980,2025-08-23T14:00:00+00:00,Not Started,Bournemouth,Wolves,Vitality Stadium,39
+1378982,2025-08-23T14:00:00+00:00,Not Started,Burnley,Sunderland,Turf Moor,39
+1378981,2025-08-23T14:00:00+00:00,Not Started,Brentford,Aston Villa,Gtech Community Stadium,39
+1378979,2025-08-23T16:30:00+00:00,Not Started,Arsenal,Leeds,Emirates Stadium,39
+1378984,2025-08-24T13:00:00+00:00,Not Started,Everton,Brighton,Hill Dickinson Stadium,39
+1378983,2025-08-24T13:00:00+00:00,Not Started,Crystal Palace,Nottingham Forest,Selhurst Park,39
+1378985,2025-08-24T15:30:00+00:00,Not Started,Fulham,Manchester United,Craven Cottage,39
+1378987,2025-08-25T19:00:00+00:00,Not Started,Newcastle,Liverpool,St. James' Park,39
+1378989,2025-08-29T19:00:00+00:00,Not Started,Aston Villa,Crystal Palace,Villa Park,39
+1378994,2025-08-30T14:00:00+00:00,Not Started,Manchester United,Burnley,Old Trafford,39
+1378998,2025-08-30T14:00:00+00:00,Not Started,Wolves,Everton,Molineux Stadium,39
+1378997,2025-08-30T14:00:00+00:00,Not Started,Tottenham,Bournemouth,Tottenham Hotspur Stadium,39
+1378991,2025-08-30T14:00:00+00:00,Not Started,Chelsea,Fulham,Stamford Bridge,39
+1378996,2025-08-30T14:00:00+00:00,Not Started,Sunderland,Brentford,Stadium of Light,39
+1378992,2025-08-30T16:30:00+00:00,Not Started,Leeds,Newcastle,Elland Road,39
+1378990,2025-08-31T13:00:00+00:00,Not Started,Brighton,Manchester City,American Express Stadium,39
+1378995,2025-08-31T13:00:00+00:00,Not Started,Nottingham Forest,West Ham,The City Ground,39
+1378993,2025-08-31T15:30:00+00:00,Not Started,Liverpool,Arsenal,Anfield,39
+1378999,2025-09-13T11:30:00+00:00,Not Started,Arsenal,Nottingham Forest,Emirates Stadium,39
+1379007,2025-09-13T14:00:00+00:00,Not Started,Newcastle,Wolves,St. James' Park,39
+1379000,2025-09-13T14:00:00+00:00,Not Started,Bournemouth,Brighton,Vitality Stadium,39
+1379005,2025-09-13T14:00:00+00:00,Not Started,Fulham,Leeds,Craven Cottage,39
+1379004,2025-09-13T14:00:00+00:00,Not Started,Everton,Aston Villa,Hill Dickinson Stadium,39
+1379003,2025-09-13T14:00:00+00:00,Not Started,Crystal Palace,Sunderland,Selhurst Park,39
+1379001,2025-09-13T14:00:00+00:00,Not Started,Brentford,Chelsea,Gtech Community Stadium,39
+1379008,2025-09-13T16:30:00+00:00,Not Started,West Ham,Tottenham,London Stadium,39
+1379002,2025-09-14T13:00:00+00:00,Not Started,Burnley,Liverpool,Turf Moor,39
+1379006,2025-09-14T15:30:00+00:00,Not Started,Manchester City,Manchester United,Etihad Stadium,39
+1379014,2025-09-20T11:30:00+00:00,Not Started,Liverpool,Everton,Anfield,39
+1379010,2025-09-20T14:00:00+00:00,Not Started,Bournemouth,Newcastle,Vitality Stadium,39
+1379018,2025-09-20T14:00:00+00:00,Not Started,Wolves,Leeds,Molineux Stadium,39
+1379012,2025-09-20T14:00:00+00:00,Not Started,Burnley,Nottingham Forest,Turf Moor,39
+1379017,2025-09-20T14:00:00+00:00,Not Started,West Ham,Crystal Palace,London Stadium,39
+1379011,2025-09-20T14:00:00+00:00,Not Started,Brighton,Tottenham,American Express Stadium,39
+1379015,2025-09-20T16:30:00+00:00,Not Started,Manchester United,Chelsea,Old Trafford,39
+1379013,2025-09-20T19:00:00+00:00,Not Started,Fulham,Brentford,Craven Cottage,39
+1379016,2025-09-21T13:00:00+00:00,Not Started,Sunderland,Aston Villa,Stadium of Light,39
+1379009,2025-09-21T15:30:00+00:00,Not Started,Arsenal,Manchester City,Emirates Stadium,39
